@@ -1,0 +1,37 @@
+network,strategy,funding,streaks,wallets,distinct_last_wagers,no_further_wager,first_before_and_none_after,first_in_settlement_block_and_none_after,wager_in_a_later_block,no_wager_after_settlement,no_wager_after_settlement_percent,no_further_wager_percent,no_wager_after_settlement_equal_wallet_percent,wallets_with_later_wagers,distinct_first_later_wagers,lower_dollar_stake,changed_multiplier,lower_dollar_stake_and_changed_multiplier,incoming_in_between
+Bitcoin,Flat Betting,All with observed settlement,124098,26037,116450,12397,1976,4448,105277,18821,15.17,9.99,32.59,19970,79945,46728,58135,24206,28800
+Bitcoin,Flat Betting,Shortfall,14410,8567,13854,4463,687,1184,8076,6334,43.96,30.97,53.04,4500,6660,3943,5170,2169,6222
+Bitcoin,Flat Betting,Below minimum including zero,13701,8240,13178,4387,671,1147,7496,6205,45.29,32.02,54.36,4217,6169,3488,4835,1925,5909
+Bitcoin,Flat Betting,Minimum affordable but target too expensive,709,575,676,76,16,37,580,129,18.19,10.72,17.93,473,496,455,335,244,313
+Bitcoin,Flat Betting,Target affordable,109681,22733,102589,7934,1288,3264,97195,12486,11.38,7.23,25.04,18625,73515,42785,52962,22037,22574
+Bitcoin,Flat Betting,Minimum met but no valid stake,7,7,7,0,1,0,6,1,14.29,0.0,14.29,6,6,0,3,0,4
+Bitcoin,Martingale,All with observed settlement,37116,13176,32152,2179,507,1026,33404,3712,10.0,5.87,17.48,11351,26418,19336,16747,8540,8910
+Bitcoin,Martingale,Shortfall,4070,2937,3686,906,181,318,2665,1405,34.52,22.26,38.78,1855,2245,1649,1608,874,2056
+Bitcoin,Martingale,Below minimum including zero,3729,2730,3389,877,172,312,2368,1361,36.5,23.52,40.59,1674,2012,1414,1438,746,1907
+Bitcoin,Martingale,Minimum affordable but target too expensive,341,268,297,29,9,6,297,44,12.9,8.5,14.93,228,234,235,170,128,149
+Bitcoin,Martingale,Target affordable,33019,11698,28439,1272,326,708,30713,2306,6.98,3.85,12.3,10543,24175,17684,15121,7664,6850
+Bitcoin,Martingale,Minimum met but no valid stake,27,25,27,1,0,0,26,1,3.7,3.7,4.0,24,26,3,18,2,4
+Bitcoin,D'Alembert,All with observed settlement,32454,12344,29570,1860,471,880,29243,3211,9.89,5.73,16.79,10669,24518,16532,14808,7835,7707
+Bitcoin,D'Alembert,Shortfall,3654,2730,3417,839,153,278,2384,1270,34.76,22.96,38.79,1724,2102,1460,1461,801,1821
+Bitcoin,D'Alembert,Below minimum including zero,3387,2557,3167,818,150,268,2151,1236,36.49,24.15,40.42,1572,1903,1284,1316,706,1700
+Bitcoin,D'Alembert,Minimum affordable but target too expensive,267,227,250,21,3,10,233,34,12.73,7.87,13.44,197,201,176,145,95,121
+Bitcoin,D'Alembert,Target affordable,28774,10945,26135,1020,318,602,26834,1940,6.74,3.54,11.51,9909,22425,15070,13330,7032,5880
+Bitcoin,D'Alembert,Minimum met but no valid stake,26,25,26,1,0,0,25,1,3.85,3.85,4.0,24,25,2,17,2,6
+Bitcoin Cash,Flat Betting,All with observed settlement,17998,7331,17331,4501,6374,675,6448,11550,64.17,25.01,81.94,1788,4343,3423,3878,1995,1724
+Bitcoin Cash,Flat Betting,Shortfall,13013,6486,12667,4143,6032,438,2400,10613,81.56,31.84,90.44,761,1516,1368,1453,815,1091
+Bitcoin Cash,Flat Betting,Below minimum including zero,12850,6442,12537,4115,5999,434,2302,10548,82.09,32.02,90.54,743,1467,1289,1378,751,1062
+Bitcoin Cash,Flat Betting,Minimum affordable but target too expensive,163,84,130,28,33,4,98,65,39.88,17.18,48.81,43,50,79,75,64,29
+Bitcoin Cash,Flat Betting,Target affordable,4971,1689,4650,352,341,237,4041,930,18.71,7.08,26.77,1316,2858,2055,2418,1180,631
+Bitcoin Cash,Flat Betting,Minimum met but no valid stake,14,13,14,6,1,0,7,7,50.0,42.86,50.0,7,7,0,7,0,2
+Bitcoin Cash,Martingale,All with observed settlement,4630,2261,4164,668,1899,65,1998,2632,56.85,14.43,70.54,745,1410,1331,1141,681,628
+Bitcoin Cash,Martingale,Shortfall,3456,1915,3138,641,1815,46,954,2502,72.4,18.55,81.73,374,639,688,524,341,453
+Bitcoin Cash,Martingale,Below minimum including zero,3391,1890,3084,639,1800,45,907,2484,73.25,18.84,82.18,359,609,650,491,314,437
+Bitcoin Cash,Martingale,Minimum affordable but target too expensive,65,41,54,2,15,1,47,18,27.69,3.08,34.15,27,30,38,33,27,16
+Bitcoin Cash,Martingale,Target affordable,1168,540,1020,27,83,19,1039,129,11.04,2.31,15.08,468,772,641,614,338,173
+Bitcoin Cash,Martingale,Minimum met but no valid stake,6,6,6,0,1,0,5,1,16.67,0.0,16.67,5,5,2,3,2,2
+Bitcoin Cash,D'Alembert,All with observed settlement,4187,2186,3904,630,1734,61,1762,2425,57.92,15.05,70.64,717,1334,1180,906,536,538
+Bitcoin Cash,D'Alembert,Shortfall,3203,1854,2970,606,1661,42,894,2309,72.09,18.92,81.52,370,625,638,454,275,415
+Bitcoin Cash,D'Alembert,Below minimum including zero,3142,1829,2914,604,1649,41,848,2294,73.01,19.22,82.09,352,594,598,419,245,396
+Bitcoin Cash,D'Alembert,Minimum affordable but target too expensive,61,42,56,2,12,1,46,15,24.59,3.28,30.95,29,31,40,35,30,19
+Bitcoin Cash,D'Alembert,Target affordable,981,525,931,24,72,19,866,115,11.72,2.45,15.33,453,712,542,451,261,123
+Bitcoin Cash,D'Alembert,Minimum met but no valid stake,3,3,3,0,1,0,2,1,33.33,0.0,33.33,2,2,0,1,0,0

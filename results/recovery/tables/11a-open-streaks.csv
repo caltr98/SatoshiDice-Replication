@@ -1,0 +1,7 @@
+network,strategy,wallets,streaks,profitable,break_even,left_open,open_wallets,open_percent,mean_within_wallet_percent,interrupted_excluded,last_negative,last_even,last_positive,median_open_stakes_usd,median_open_result_usd
+Bitcoin,Flat Betting,27863,287483,163385,0,124098,26037,43.17,71.81,16721,88670,0,35428,20.22,-8.76
+Bitcoin,Martingale,16800,131186,94070,0,37116,13176,28.29,53.02,5157,32983,0,4133,18.33,-13.97
+Bitcoin,D'Alembert,16165,103261,70807,0,32454,12344,31.43,53.0,4512,27301,0,5153,17.37,-11.63
+Bitcoin Cash,Flat Betting,8300,36985,13145,5836,18004,7331,48.68,76.74,3887,14566,65,3373,11.27,-6.84
+Bitcoin Cash,Martingale,2968,12858,8001,226,4631,2262,36.02,61.67,1336,4212,26,393,13.38,-9.56
+Bitcoin Cash,D'Alembert,2915,11700,7240,271,4189,2187,35.8,61.23,1203,3748,26,415,12.52,-9.07

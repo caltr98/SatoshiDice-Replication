@@ -1,0 +1,4 @@
+chain,rule,unique_terminals,shared_terminal,classification_varies,cost_varies,ledger_mismatches
+BTC,1,116450,4841,0,0,0
+BTC,2,32152,3223,6,73,0
+BTC,3,29570,1944,21,1377,0

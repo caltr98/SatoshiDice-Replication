@@ -1,0 +1,4 @@
+chain,rule,unique_terminals,shared_terminal,classification_varies,cost_varies,ledger_mismatches
+BCH,1,17331,449,0,0,0
+BCH,2,4164,293,0,9,0
+BCH,3,3904,207,0,157,0

@@ -1,0 +1,4 @@
+chain,rule,n,unique_terminals,fallen_below_min,regained_min,lost_cover,gained_cover,same_block,changed_day
+BCH,1,17998,17331,4057,210,4032,207,3381,6314
+BCH,2,4630,4164,1441,73,1414,69,423,2125
+BCH,3,4187,3904,1311,70,1302,69,439,1841

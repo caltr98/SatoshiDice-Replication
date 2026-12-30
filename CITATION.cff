@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the commit used for your analysis. Cite the dataset separately."
+type: software
+title: "SatoshiDice replication"
+authors:
+  - family-names: Turco
+    given-names: Calogero
+repository-code: "https://github.com/caltr98/SatoshiDice-Replication"
+url: "https://github.com/caltr98/SatoshiDice-Replication"
+license: MIT

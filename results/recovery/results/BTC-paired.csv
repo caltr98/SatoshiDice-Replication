@@ -1,0 +1,4 @@
+chain,rule,n,unique_terminals,fallen_below_min,regained_min,lost_cover,gained_cover,same_block,changed_day
+BTC,1,124098,116450,1352,3956,1393,3956,73304,982
+BTC,2,37116,32152,473,898,495,868,21539,286
+BTC,3,32454,29570,405,880,421,892,19217,230

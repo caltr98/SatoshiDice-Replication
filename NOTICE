@@ -1,0 +1,19 @@
+SatoshiDice replication
+
+Copyright (c) 2026 Calogero Turco and contributors.
+The original software is distributed under the MIT license in LICENSE.
+
+The original compilation, tables and documentation are available under
+Creative Commons Attribution 4.0 International to the extent the contributors
+hold the relevant rights. Credit Calogero Turco, identify the material,
+retain the source and license links, and indicate any changes.
+https://creativecommons.org/licenses/by/4.0/
+https://huggingface.co/datasets/caltr98/SatoshiDice
+https://github.com/caltr98/SatoshiDice-Replication
+
+The daily exchange rates from Coin Metrics community data retain their
+CC BY-NC 4.0 terms. The analysis assigns dates and scales rates for
+conversion to USD. Other third-party materials retain their own terms.
+https://github.com/coinmetrics/data
+https://github.com/coinmetrics/data/blob/master/LICENSE
+https://github.com/caltr98/SatoshiDice-Replication/blob/main/docs/data_sources.md

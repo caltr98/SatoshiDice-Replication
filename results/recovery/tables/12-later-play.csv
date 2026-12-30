@@ -1,0 +1,37 @@
+network,strategy,funding,streaks,wallets,no_further_wager,further_play_only_through_settlement_block,wager_in_a_later_block,no_wager_after_settlement,no_wager_after_settlement_percent,no_further_wager_percent
+Bitcoin,Flat Betting,Zero balance,516,358,167,182,167,349,67.64,32.36
+Bitcoin,Flat Betting,Positive balance below minimum,13185,7987,4220,1636,7329,5856,44.41,32.01
+Bitcoin,Flat Betting,Minimum affordable but target too expensive,709,575,76,53,580,129,18.19,10.72
+Bitcoin,Flat Betting,Change required,9285,5071,649,516,8120,1165,12.55,6.99
+Bitcoin,Flat Betting,Same odds and stake proportions affordable,100396,21220,7285,4036,89075,11321,11.28,7.26
+Bitcoin,Flat Betting,Minimum met but no valid stake,7,7,0,1,6,1,14.29,0.0
+Bitcoin,Martingale,Zero balance,136,113,39,46,51,85,62.5,28.68
+Bitcoin,Martingale,Positive balance below minimum,3593,2628,838,438,2317,1276,35.51,23.32
+Bitcoin,Martingale,Minimum affordable but target too expensive,341,268,29,15,297,44,12.9,8.5
+Bitcoin,Martingale,Change required,8498,4949,501,318,7679,819,9.64,5.9
+Bitcoin,Martingale,Same odds and stake proportions affordable,24521,9248,771,716,23034,1487,6.06,3.14
+Bitcoin,Martingale,Minimum met but no valid stake,27,25,1,0,26,1,3.7,3.7
+Bitcoin,D'Alembert,Zero balance,111,93,24,42,45,66,59.46,21.62
+Bitcoin,D'Alembert,Positive balance below minimum,3276,2479,794,376,2106,1170,35.71,24.24
+Bitcoin,D'Alembert,Minimum affordable but target too expensive,267,227,21,13,233,34,12.73,7.87
+Bitcoin,D'Alembert,Change required,5478,3705,303,219,4956,522,9.53,5.53
+Bitcoin,D'Alembert,Same odds and stake proportions affordable,23296,9171,717,701,21878,1418,6.09,3.08
+Bitcoin,D'Alembert,Minimum met but no valid stake,26,25,1,0,25,1,3.85,3.85
+Bitcoin Cash,Flat Betting,Zero balance,10888,5972,3905,5526,1457,9431,86.62,35.87
+Bitcoin Cash,Flat Betting,Positive balance below minimum,1962,586,210,907,845,1117,56.93,10.7
+Bitcoin Cash,Flat Betting,Minimum affordable but target too expensive,163,84,28,37,98,65,39.88,17.18
+Bitcoin Cash,Flat Betting,Change required,433,219,14,68,351,82,18.94,3.23
+Bitcoin Cash,Flat Betting,Same odds and stake proportions affordable,4538,1615,338,510,3690,848,18.69,7.45
+Bitcoin Cash,Flat Betting,Minimum met but no valid stake,14,13,6,1,7,7,50.0,42.86
+Bitcoin Cash,Martingale,Zero balance,2705,1640,598,1565,542,2163,79.96,22.11
+Bitcoin Cash,Martingale,Positive balance below minimum,686,292,41,280,365,321,46.79,5.98
+Bitcoin Cash,Martingale,Minimum affordable but target too expensive,65,41,2,16,47,18,27.69,3.08
+Bitcoin Cash,Martingale,Change required,273,164,9,35,229,44,16.12,3.3
+Bitcoin Cash,Martingale,Same odds and stake proportions affordable,895,443,18,67,810,85,9.5,2.01
+Bitcoin Cash,Martingale,Minimum met but no valid stake,6,6,0,1,5,1,16.67,0.0
+Bitcoin Cash,D'Alembert,Zero balance,2569,1614,579,1470,520,2049,79.76,22.54
+Bitcoin Cash,D'Alembert,Positive balance below minimum,573,259,25,220,328,245,42.76,4.36
+Bitcoin Cash,D'Alembert,Minimum affordable but target too expensive,61,42,2,13,46,15,24.59,3.28
+Bitcoin Cash,D'Alembert,Change required,176,120,6,25,145,31,17.61,3.41
+Bitcoin Cash,D'Alembert,Same odds and stake proportions affordable,805,458,18,66,721,84,10.43,2.24
+Bitcoin Cash,D'Alembert,Minimum met but no valid stake,3,3,0,1,2,1,33.33,0.0

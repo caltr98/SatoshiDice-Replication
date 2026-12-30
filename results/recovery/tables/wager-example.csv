@@ -1,0 +1,4 @@
+step_number,date_utc,wager_block,settlement_block,stake_usd,nominal_prize_usd,ordinary_payment_usd,net_gain_usd,matching_streaks,matching_strategy_pairs,singleton_started,affected_streaks_still_open,affected_streaks_closed
+1,2018-02-05,516049,516056,8.76,17.34,0.0,-8.76,0,0,1,1,0
+2,2018-02-05,516049,516056,4.38,8.67,0.0,-4.38,0,0,1,1,0
+3,2018-02-05,516049,516049,8.76,17.34,17.34,8.58,2,3,0,1,1

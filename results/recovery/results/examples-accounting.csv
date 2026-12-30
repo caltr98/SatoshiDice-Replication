@@ -1,0 +1,5 @@
+example,step_label,net_usd,wagered_usd,native_sign
+overlap,first and third,-0.18,17.52,-1
+overlap,second and third,4.2,13.14,1
+overlap,wallet over three,-4.56,21.9,-1
+day_change,two dates,-0.32,70.24,0
